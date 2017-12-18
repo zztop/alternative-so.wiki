@@ -1,4 +1,3 @@
-# Create dataset
 Corpus dataset can be created either directly from Google BigQuery dataset or the embedded SQLITE database so.db included in the repository.  
 
 ### Dataset from Google BigQuery
