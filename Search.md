@@ -6,7 +6,7 @@
      As seen below Answer titles with the relevant SO user scores mentioned in lables are displayed. Answers are sorted out by Relevance as determined by OkapiBM25 algorithm.
      Clicking any of the Answer title reveals full answer text
 
-    [logo]: ''
+    [[https://github.com/zztop/alternative-so/search_rel.png]]
 
   2. Search by Answer Score - User enters Question and select Search by Answer Score checkbox and submits. All answered are displayed as mentioned above, however they are sorted by SO answer scores. OkapiBM25 is used to first search the most relevant answers and then they are sorted by answer scores  
-    [logo]: ''
+    [[https://github.com/zztop/alternative-so/search_score.png]]
