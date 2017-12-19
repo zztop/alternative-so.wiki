@@ -36,15 +36,18 @@ For creating dataset one need to request [here](mailto:zaryab.ahmad@gmail.com) a
         pq.id ASC
 ```
 
-User can then invoke ```SoDatasetCreator.create_dataset``` method to create Corpus dataset. 
-> In order to connect to Google Big Query one needs to set correct authentication token. Follow instructions [here](https://cloud.google.com/docs/authentication/getting-started) to do so
-> This method creates a folder with corpus dataset files. 
+  User can then invoke ```SoDatasetCreator.create_dataset``` method to create Corpus dataset. This method creates a folder with corpus dataset files. 
 
-> Once done add ```line.toml``` file in the dataset folder with following content
+> In order to connect to Google Big Query one needs to set correct authentication token. Follow instructions [here](https://cloud.google.com/docs/authentication/getting-started) to do so.
+
+
+
+  Once done add ```line.toml``` file in the dataset folder with following content
 ```toml
 type = "line-corpus"
 metadata = [{name = "index", type="int"},{name="score",type ="int"}]
 ```
-> This process also creates a SQLITE file ```so.db```. This database contains so_qa table , which is an extract of the Big Query table
+
+  This process also creates a SQLITE file ```so.db```. This database contains so_qa table , which is an extract of the Big Query table
 
 
