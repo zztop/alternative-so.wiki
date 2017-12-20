@@ -20,7 +20,7 @@ For creating dataset one need to request [here](mailto:zaryab.ahmad@gmail.com) a
         and pq.accepted_answer_id = po.id 
         WHERE
         DATE(pq.creation_date) > DATE('2012-12-30')
-        AND DATE(pq.creation_date) < DATE('2013-03-01')
+        AND DATE(pq.creation_date) <DATE('2013-06-01')
         AND pq.score > 0
         AND UPPER(pq.tags) LIKE '%JAVA%'
         AND UPPER(pq.tags) NOT LIKE '%JAVASCRIPT%'
